@@ -33,6 +33,12 @@ La interfaz está disponible en **ocho idiomas**: español, inglés, portugués,
 - Dejar pasajes en **«Ver más tarde»** para retomarlos cuando quieras.
 - Copiar párrafos con su referencia.
 
+### Planes de lectura
+- **La Biblia en un año** (o en el tiempo que elijas): el orden de los libros se sortea para cada persona, pero el plan siempre incluye los 1189 capítulos sin dejarse ninguno.
+- **Los mensajes** en orden cronológico, repartidos según lo que se tarda en leer cada uno, o un **plan a tu medida** con los libros y años que quieras. Puedes llevar varios planes a la vez.
+- Cada día, al abrir la aplicación, te dice **qué te toca leer hoy**, y un panel muestra cuántos días llevas, cuánto te falta y si vas al día.
+- **Comparte tu plan por WhatsApp** para que otra persona lo cargue y lea lo mismo que tú.
+
 ### Estudiar la Biblia
 - **Interlineal** en hebreo y griego, palabra por palabra, con números **Strong**, análisis gramatical y traducción literal.
 - **Diccionarios** Strong (hebreo y griego) y Hitchcock de nombres bíblicos, con varias entradas abiertas a la vez.
@@ -51,7 +57,7 @@ La interfaz está disponible en **ocho idiomas**: español, inglés, portugués,
 - Opción de descargar solo con Wi-Fi y descargas que se reanudan si se interrumpen.
 
 ### Que sea tuya
-- Tus notas, marcadores y ajustes se guardan en tu dispositivo, cifrados y con **copia de seguridad**.
+- Tus notas, marcadores, planes de lectura y ajustes se guardan en tu dispositivo, cifrados y con **copia de seguridad**.
 - La aplicación **se actualiza sola**: te avisa cuando hay una versión nueva y la instala con un toque, conservando tus datos.
 - El contenido descargado ocupa **la mitad de espacio** que antes, sin perder nada.
 - Un botón **«Novedades»** muestra lo nuevo de cada versión.
@@ -87,7 +93,7 @@ Entra en la sección **[Releases](../../releases/latest)**, elige tu sistema y d
 
 ## English
 
-**Infobase LVC** is a free digital library by **La Voz de Consumación (LVC)** for reading and studying **The Message** of Brother **William Marrion Branham** alongside the **Bible**. It includes Strong's interlinear, dictionaries, classic Bible commentaries (each chapter opens with an outline of its points that takes you to the comment and the verse), a Bible atlas, notes, bookmarks, global search, and a catalogue of messages in 89 languages. It works offline once your content is downloaded, and the interface is available in Spanish, English, Portuguese, French, Italian, Romanian, Chinese and Arabic.
+**Infobase LVC** is a free digital library by **La Voz de Consumación (LVC)** for reading and studying **The Message** of Brother **William Marrion Branham** alongside the **Bible**. It includes reading plans (the whole Bible in a year with a book order drawn just for you, the messages in chronological order, or your own plan, shareable on WhatsApp), Strong's interlinear, dictionaries, classic Bible commentaries (each chapter opens with an outline of its points that takes you to the comment and the verse), a Bible atlas, notes, bookmarks, global search, and a catalogue of messages in 89 languages. It works offline once your content is downloaded, and the interface is available in Spanish, English, Portuguese, French, Italian, Romanian, Chinese and Arabic.
 
 Available for **Windows, Android, Linux and macOS** (on Android, pick `arm64-v8a` unless your phone is an older 32-bit model). [Download the latest version](../../releases/latest).
 
