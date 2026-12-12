@@ -20,6 +20,13 @@
    "tipo": "biblia",
    "idioma": "en",
    "gzip": true
+  },
+  {
+   "nombre": "mensajes-es-e5s-v1.ibi",
+   "bytes": 67605861,
+   "tipo": "mensajes",
+   "idioma": "es",
+   "gzip": true
   }
  ]
 }
