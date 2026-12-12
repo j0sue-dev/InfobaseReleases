@@ -27,6 +27,13 @@
    "tipo": "mensajes",
    "idioma": "es",
    "gzip": true
+  },
+  {
+   "nombre": "mensajes-en-e5s-v1.ibi",
+   "bytes": 64316943,
+   "tipo": "mensajes",
+   "idioma": "en",
+   "gzip": true
   }
  ]
 }
