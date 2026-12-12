@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "archivos": [
   {
    "nombre": "modelo-e5s-v1.ibm",
@@ -8,29 +8,29 @@
    "gzip": true
   },
   {
-   "nombre": "biblia-es-e5s-v1.ibi",
-   "bytes": 12354780,
+   "nombre": "biblia-es-e5s-v2.ibi",
+   "bytes": 5742545,
    "tipo": "biblia",
    "idioma": "es",
    "gzip": true
   },
   {
-   "nombre": "biblia-en-e5s-v1.ibi",
-   "bytes": 12255651,
+   "nombre": "biblia-en-e5s-v2.ibi",
+   "bytes": 5670621,
    "tipo": "biblia",
    "idioma": "en",
    "gzip": true
   },
   {
-   "nombre": "mensajes-es-e5s-v1.ibi",
-   "bytes": 67605861,
+   "nombre": "mensajes-es-e5s-v2.ibi",
+   "bytes": 25088528,
    "tipo": "mensajes",
    "idioma": "es",
    "gzip": true
   },
   {
-   "nombre": "mensajes-en-e5s-v1.ibi",
-   "bytes": 64316943,
+   "nombre": "mensajes-en-e5s-v2.ibi",
+   "bytes": 23431335,
    "tipo": "mensajes",
    "idioma": "en",
    "gzip": true
