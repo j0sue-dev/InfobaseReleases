@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "archivos": [
+  {
+   "nombre": "modelo-e5s-v1.ibm",
+   "bytes": 43821172,
+   "tipo": "modelo",
+   "gzip": true
+  },
+  {
+   "nombre": "biblia-es-e5s-v1.ibi",
+   "bytes": 12354780,
+   "tipo": "biblia",
+   "idioma": "es",
+   "gzip": true
+  },
+  {
+   "nombre": "biblia-en-e5s-v1.ibi",
+   "bytes": 12255651,
+   "tipo": "biblia",
+   "idioma": "en",
+   "gzip": true
+  }
+ ]
+}

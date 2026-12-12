@@ -1,0 +1,1 @@
+Rama temporal: archivos de la prerelease busqueda-ia-v1 (modelo e índices de la búsqueda con IA de Infobase). Se borra cuando estén subidos a la release.
